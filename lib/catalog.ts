@@ -177,6 +177,8 @@ const ITEMS_RAW: Item[] = [
     description: "A gnome holding a sign. I can change the message for any holiday." },
   { id: "holiday-candle", name: "Holiday Candle Lantern", category: "holiday", price: 25,
     description: "A wooden lantern with a battery candle inside, greenery at the base and a plaid bow on the wire handle. Set it on a mantel or hang it up. Batteries needed." },
+  { id: "snowman-lantern", name: "Snowman Lantern", category: "holiday", price: 25,
+    description: "A wooden snowman lantern with a black top hat, buffalo-plaid ribbon and a carrot nose. Comes with a battery-operated tealight in a glass holder." },
 ];
 
 export const ITEMS = ITEMS_RAW.map((it) => ({

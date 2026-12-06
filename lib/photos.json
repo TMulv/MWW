@@ -1060,5 +1060,13 @@
    "w": 1200,
    "h": 1600
   }
+ ],
+ "snowman-lantern": [
+  {
+   "src": "/photos/snowman-lantern-1.jpg",
+   "thumb": "/photos/thumbs/snowman-lantern-1.jpg",
+   "w": 1200,
+   "h": 1600
+  }
  ]
 }
