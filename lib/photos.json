@@ -1068,5 +1068,13 @@
    "w": 1200,
    "h": 1600
   }
+ ],
+ "fire-co-5-glass-ornament": [
+  {
+   "src": "/photos/fire-co-5-glass-ornament-1.jpg",
+   "thumb": "/photos/thumbs/fire-co-5-glass-ornament-1.jpg",
+   "w": 1200,
+   "h": 1600
+  }
  ]
 }
