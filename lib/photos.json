@@ -1076,5 +1076,14 @@
    "w": 1200,
    "h": 1600
   }
+ ],
+ "christmas-cutting-board": [
+  {
+   "src": "/photos/christmas-cutting-board-1.jpg",
+   "thumb": "/photos/thumbs/christmas-cutting-board-1.jpg",
+   "w": 1600,
+   "h": 848,
+   "cutout": true
+  }
  ]
 }
