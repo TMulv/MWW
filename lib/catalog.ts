@@ -183,6 +183,8 @@ const ITEMS_RAW: Item[] = [
     description: "A wooden snowman lantern with a black top hat, buffalo-plaid ribbon and a carrot nose. Comes with a battery-operated tealight in a glass holder." },
   { id: "christmas-cutting-board", name: "Christmas Snowman Cutting Board", category: "holiday", price: 22,
     description: "A wood cutting board with a handle, laser-engraved with a snowman, lantern and snowy pine trees. 15.7 x 7.8 inches. Use it to serve charcuterie, cheese, bread, fruit or vegetables." },
+  { id: "slate-cheese-board", name: "Slate Cheese Board", category: "holiday", price: 22,
+    description: "A natural black slate serving board, laser-engraved with a snowy barn, silo and horse-drawn sleigh. 12 x 8 inches. Great for cheese, charcuterie, fruit and appetizers at parties." },
 ];
 
 export const ITEMS = ITEMS_RAW.map((it) => ({

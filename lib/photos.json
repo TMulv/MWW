@@ -1085,5 +1085,13 @@
    "h": 848,
    "cutout": true
   }
+ ],
+ "slate-cheese-board": [
+  {
+   "src": "/photos/slate-cheese-board-1.jpg",
+   "thumb": "/photos/thumbs/slate-cheese-board-1.jpg",
+   "w": 1600,
+   "h": 1200
+  }
  ]
 }
